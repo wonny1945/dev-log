@@ -6,6 +6,16 @@
   const whatIDo = [
     {
       ko: {
+        title: 'AI Agent 개발',
+        desc: '설비 이력·도면·매뉴얼을 지식그래프로 연결하고 근거와 함께 답하는 Agentic RAG'
+      },
+      en: {
+        title: 'AI Agent Development',
+        desc: 'Agentic RAG over a knowledge graph of equipment history, drawings, and manuals, with cited answers'
+      }
+    },
+    {
+      ko: {
         title: 'Cloud Full Stack 개발',
         desc: 'AWS 기반 서버리스 아키텍처, CI/CD, 프론트엔드부터 인프라까지'
       },
@@ -38,6 +48,18 @@
 
   const selectedWork = [
     {
+      ko: { title: '설비 지식그래프 AI Agent', achievement: 'PoC · 근거를 인용하는 설비 자연어 검색' },
+      en: { title: 'Equipment Knowledge Graph AI Agent', achievement: 'PoC · natural-language equipment search with citations' }
+    },
+    {
+      ko: { title: '설비 격리 AI Advisor', achievement: 'PoC · 온톨로지 기반 Agentic RAG' },
+      en: { title: 'Equipment Isolation AI Advisor', achievement: 'PoC · ontology-based Agentic RAG' }
+    },
+    {
+      ko: { title: '차세대 설비관리시스템', achievement: 'Tech Lead · 스크럼 마스터, 2주 스프린트 15회' },
+      en: { title: 'Next-gen Plant Maintenance System', achievement: 'Tech Lead · Scrum Master, 15 two-week sprints' }
+    },
+    {
       ko: { title: '인계일지 Graph-RAG 검색', achievement: '11년치 운전 이력 검색 실활용' },
       en: { title: 'Logbook Graph-RAG Search', achievement: '11 years of logs in active use' }
     },
@@ -52,6 +74,10 @@
     {
       ko: { title: 'SPOT 로봇 24시간 점검', achievement: '이상 월 6~10건 감지' },
       en: { title: 'SPOT Robot 24/7 Inspection', achievement: '6–10 anomalies detected monthly' }
+    },
+    {
+      ko: { title: 'TMS 배출물질 관제', achievement: '6개 발전소 실시간 규제 관제 구축' },
+      en: { title: 'TMS Emissions Monitoring', achievement: 'Real-time compliance monitoring for 6 plants' }
     }
   ];
 
@@ -72,11 +98,11 @@
     {
       ko: {
         company: 'GS EPS · DX솔루션팀 매니저',
-        desc: 'Cloud Full Stack 개발, DevOps, DX 솔루션 발굴'
+        desc: 'AI Agent·Cloud Full Stack 개발, 스크럼 마스터, DX 솔루션 발굴'
       },
       en: {
         company: 'GS EPS · DX Solution Team Manager',
-        desc: 'Cloud Full Stack Development, DevOps, DX Solution Discovery'
+        desc: 'AI Agent & Cloud Full Stack Development, Scrum Master, DX Solution Discovery'
       },
       period: { ko: '2020.07 – 현재', en: '2020.07 – Present' }
     },
